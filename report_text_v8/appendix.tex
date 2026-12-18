@@ -1,0 +1,94 @@
+
+\clearpage
+\appendix
+\part*{Appendices}
+
+\section{Method}\label{sec:method}
+
+\paragraph{Universe.} Every halal ETF found that a Canadian retail investor can buy in an ordinary brokerage account, plus the three cheapest US physical gold trusts. UCITS funds listed in Europe are excluded because Canadian retail investors cannot easily buy them, and so are conventional ETFs that only pass a third-party screen, because they have no Shariah supervision or purification process.
+
+\paragraph{Data.} Daily prices, distributions and volumes from Yahoo Finance for each fund's full history to 10 December 2026, adjusted for distributions (total return) and converted to Canadian dollars at the daily USD/CAD rate. One erroneous price was removed by a fixed rule (a one-day move over 20\% undone the next day): AMEM at \$53.00 on 6 August 2026. Because WSHR's daily quotes are sometimes stale, volatility is also measured from weekly prices as a check; for WSHR both give about 11\%.
+
+\paragraph{Rules fixed before the data.} The goal rules, the scorecard and its weights were written before any return or risk figure was computed. Risk is measured over the common window 20 December 2023 -- 10 December 2026. For funds younger than three years, volatility is estimated as the fund's volatility relative to an older reference fund on the days both traded (SPUS; SPWO for AMEM), times the reference's three-year volatility.
+
+\paragraph{Scorecard (each line 0, 1 or 2 points).}
+\emph{Shariah quality (40\%):} a named independent Shariah board for the fund (2) or a certifier or adviser only (1); an external audit or published audit certificate (2) or a review by the same firm (1); a screen at the AAOIFI 30\% level or asset-based sukuk (2), or 33\% limits or an in-house policy (1), with gold's structural pass scored 1; a published purification figure, or no income to purify (2), or a stated process without a figure (1).
+\emph{Investment quality (40\%):} MER $\leq$0.45\% (2), $\leq$0.60\% (1); median spread $\leq$0.05\% (2), $\leq$0.15\% (1); at least 200 holdings and a top ten of at most 45\% (one point each; not scored for gold); assets of at least US\$100 million and at least three years of history (one point each).
+\emph{Fit for a Canadian (20\%):} all-in cost in the standard case $\leq$0.60\% (2), $\leq$1.00\% (1); listing in CAD (2) or USD (1).
+Each block is a percentage of its maximum; the total is the weighted sum; ties go to the lower all-in cost.
+
+\paragraph{All-in cost.} MER; purification (yield $\times$ purification rate); US withholding in a TFSA (15\% of the yield for US-listed funds); foreign tax inside the fund (10\% of the yield times the estimated share of non-US holdings, plus 15\% on WSHR's US share; none for sukuk); currency conversion (3\% per round trip in the standard case, 0.2\% with Norbert's gambit); one full bid-ask spread per round trip. Conversion and spread are spread over the goal's holding period (3 years for G1, 10 for the others). Spreads are SP Funds' published medians where available, otherwise a size-based assumption (0.30\% under US\$50 million; 0.15\% for WSHR; 0.10\% otherwise; 0.03\% for gold). A spread estimator based on daily high, low and close prices was tested against the published spreads, failed, and was not used.
+
+\paragraph{Changes made after the first run, reported openly.}
+(A) The diversifier test (correlation under 0.30) was limited to funds with at least 8\% volatility, so that the low-risk sukuk fund is placed in the preservation goal. (B) Equity funds with 8--14\% volatility and a yield under 3\% (WSHR, AMEI), which no rule covered, were placed in core growth. (C) Fact corrections from newer sources: the Amana ETFs' purification line was raised from 0 to 1 (Amana publishes annual purification factors), and MNZL's top-ten weight was updated to 43.2\%. None of these changes alters a goal winner.
+
+\paragraph{Original studies (Part~III).} Weekly total returns in US dollars over each fund's life. Fund against market: mean weekly gap annualised (times 52), 95\% range from its standard error, $t$-statistic; beta from an ordinary least-squares regression on the market. Sector tilt: weekly fund-minus-SPY gap regressed on XLK-minus-SPY and XLF-minus-SPY; the intercept, annualised, is the part not explained by the two sectors. Crash windows: every SPY fall of more than 10\% from a peak since 16 July 2019, peak to lowest close. Crash and calm weeks for the correlation study are the weeks inside and outside those windows. Holdings: every quarterly SEC form N-PORT filing of each fund (May 2020 to August 2026); overlap is the sum over securities of the smaller of the two weights; effective holdings is one divided by the sum of squared weights; countries from each security's ISIN. Sector weights from Yahoo Finance fund profiles (12 December 2026). Twenty-year cost: 7\% a year before costs, compounded net of each cost case, currency conversion spread over the 20 years.
+
+\paragraph{Studies 8--10 (Part~III).} Currency: weekly and whole-life total returns in USD, combined with the change in CAD per USD (Yahoo Finance CAD=X); the CAD return is the product $(1+r_{\text{USD}})(1+r_{\text{FX}})-1$. Filings: every cached N-PORT filing of each fund's own series, one per report date (the newest if amended), checked for holdings flagged as on loan or as lending collateral, amounts payable to banks or others, derivative asset categories, and money-market, Treasury or other debt holdings in equity funds. N-PORT reports are public once per fiscal quarter, so each is a snapshot of one date. The debt test cannot be used for the sukuk fund, whose sukuk are reported in the same category as bonds; script 29 checks its holdings by name instead (sukuk, sukuk programme and issuer words, against Treasury, bill and money-market words) and reports the share it cannot identify. Screen turnover: for consecutive quarterly filings (at most 100 days apart), the summed earlier weight of holdings no longer present (matched by ISIN, else by name), regressed on SPY's total return over the same and the previous quarter (ordinary least squares; with 10 to 25 quarters these are descriptive tests). Distributions: every distribution in Yahoo Finance's record to 10 December 2026.
+
+\paragraph{Study 11 (factors).} Daily Fama--French five factors and momentum (US and developed markets, Kenneth French data library, to 30 October 2026), compounded to Friday weeks. Each fund's weekly USD total return minus its benchmark's (SPY or ACWI) is regressed on the six factors with Newey-West standard errors; WSHR is converted to US dollars. SPY and ACWI regressed on their own factors serve as checks (market loadings 1.005 and 1.021, $R^2$ 98.6\% and 97.6\%).
+
+\paragraph{Rankings (Part~II).} Size: assets under management from issuer pages. Volume: median daily dollar volume over the last 252 trading days. Volatility and growth: CAD, 20 December 2023 to 10 December 2026 (estimated for young funds, as above). Sharpe: annual return over volatility with a 0\% risk-free rate, 95\% range from Lo (2002). Age: years since launch.
+
+\paragraph{Changes after the external review (13 December 2026).} (D) Shariah governance gate: a fund with neither a Shariah board nor a Shariah audit (lines A1 and A2 both 0) cannot outscore any supervised fund; its total is capped one point below the lowest supervised total (24). The gate measures documented governance, not permissibility: a capped score says that a fund has no Shariah board or audit of its own, not that its holdings are impermissible, and no score in this report is a religious ruling. This affects only the three gold trusts, whose uncapped score (70) is still used to rank them against each other; no goal winner changed. (E) The fund-versus-market and sector tests now use Newey-West standard errors, do not test funds with under one year of data, and split the average gap into sector contributions and $\alpha$ instead of reporting $R^2$ as the explained share (which version~2 did in error). (F) Young funds' estimated volatilities are no longer ranked. The pre-registered concentration rule is kept unchanged; the ranking without it is shown beside it throughout.
+
+\paragraph{Reproducibility.} The study is a pipeline of 23 Python scripts, numbered 01 to 29 by step (numbers 08, 14, 15, 17, 24 and 25 belonged to earlier report builders and slide decks and are not reused) (pandas, NumPy, matplotlib; regressions and Newey-West errors written out in NumPy). Scripts 01, 09, 10 and 18 download the raw data (Yahoo Finance prices, distributions and USD/CAD; SEC EDGAR N-PORT XML; Yahoo fund profiles; the Kenneth French data library); scripts 02--05, 11--13, 19--23 and 29 compute every result; scripts 06, 07, 16 and 26 draw the figures (one shared chart style), script 27 builds this document, and script 28 writes the data release; script 29 checks the sukuk fund's holdings by name. Each script saves its results to a spreadsheet and a text log, and every number in this report is read from those files rather than typed.
+
+\paragraph{Data release.} Script 28 copies the main results into a public data release, named \emph{2026-r1} (edition 2026, release 1). Release numbers are independent of the report's version numbers: this report (version 7) uses release 2026-r1, and a release never changes once published; a correction gets a new release number. The release holds a one-row-per-fund master table, risk and return measures, concentration and its history, the overlap matrix, the full Canadian cost model, the goal-portfolio results, the list of all 148 SEC reports with their accession numbers, and the sukuk-fund check, as CSV files and as one Excel workbook. A data dictionary gives each variable's definition, unit, source and type (observed, estimated or assumed), and a checksum file lets a reader confirm that the release has not changed since publication. Because every value is copied from the same result files as this report, the two cannot disagree.
+
+\section{Sources}\label{sec:sources}
+
+Links were checked when this version was prepared (December 2026). Where an issuer document is cited without a link, the report holds the fact but not a stable address for the document; those items are listed at the end of this appendix.
+
+\paragraph{Code and data.} Scripts, result files and the data release: \url{https://github.com/Azhan-Amc/Halal-ETF-Report-2026}.
+
+\paragraph{Regulatory filings.} U.S.\ Securities and Exchange Commission, EDGAR, Form N-PORT-P reports of each US-listed fund, May 2020 to August 2026 (Table~\ref{tab:edgar}); downloaded with script 09 through the EDGAR series lookup at \url{https://www.sec.gov/cgi-bin/browse-edgar} and \url{https://www.sec.gov/files/company_tickers_mf.json}.
+
+\paragraph{Issuer documents.} SP Funds fund pages, purification calculator and performance tables, \url{https://www.sp-funds.com} (retrieved 11 December 2026). Saturna Capital, Amana ETFs (AMGR, AMEI, AMEM), \url{https://www.saturna.com/amana}. Ratings Intelligence, Shariah audit fatwa for the Wealthsimple Shariah World Equity Index ETF, period 1 July -- 31 December 2025, \url{https://www.cdn.wealthsimple.com/en-ca/pdfs/Audit_Fatwa_Wealthsimple_31122025.pdf}. Prospectuses and statements of additional information of SP Funds Trust, Listed Funds Trust (Wahed, 2022), EA Series Trust (Manzil, November 2025 and its September 2026 supplement) and Amana Mutual Funds Trust (June 2026); annual reports (Form 10-K) and fact sheets of the World Gold Trust (GLDM), iShares Gold Trust and abrdn Gold ETF Trust; the Wealthsimple ETFs prospectus (Mackenzie); FTSE Russell ground rules for the Russell IdealRatings Manzil Halal USA Broad Market Custom Index (November 2025); S\&P Dow Jones Indices index pages; Wahed's purification notice; the World Gold Council's note on gold ETF lending.
+
+\paragraph{Market and factor data.} Yahoo Finance daily prices, distributions and USD/CAD (CAD=X), \url{https://finance.yahoo.com}, downloaded to 10 December 2026 by script 01; sector profiles by script 10. Kenneth R.\ French Data Library, Fama--French five factors and momentum, daily, US and developed markets, \url{https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html}, data to 30 October 2026, downloaded by script 18.
+
+\paragraph{Shariah and tax standards.} AAOIFI Shariah Standard No.~21 (Financial Papers: Shares and Bonds) and No.~57 (Gold and its Trading Controls). Canada Revenue Agency guidance on Form T1135; Canada's 2026 federal budget (proposed T1135 threshold); bank and accounting-firm guides to US estate tax for Canadians (TD, BDO, CIBC, 2026).
+
+\paragraph{Secondary sources.} Several fund facts (assets, holdings counts, top-ten weights, some fees) were taken from aggregators: Stock Analysis (\url{https://stockanalysis.com/etf/}; holdings pages dated per fund in Table~\ref{tab:factsrc}), Halal Wallet (overview of halal ETFs, 13 November 2026), Halal Times (2026), Pensions \& Investments ETF pages, Investing.com, AAII, Morningstar, ETFdb, 24/7 Wall St., LifeMoney and Musaffa. Table~\ref{tab:factsrc} shows, fund by fund, which sources were recorded.
+
+%%SOURCES_TABLES%%
+
+\paragraph{Academic references.}
+\begin{itemize}[leftmargin=1.2em,itemindent=-1.2em,label={},itemsep=1pt]
+\item Abdi, F. and Ranaldo, A. (2017). A simple estimation of bid-ask spreads from daily close, high, and low prices. \emph{Review of Financial Studies} 30(12), 4437--4480. \url{https://doi.org/10.1093/rfs/hhx084}.
+\item Carhart, M.~M. (1997). On persistence in mutual fund performance. \emph{Journal of Finance} 52(1), 57--82. \url{https://doi.org/10.1111/j.1540-6261.1997.tb03808.x}.
+\item Derigs, U. and Marzban, S. (2008). Review and analysis of current Shariah-compliant equity screening practices. \emph{International Journal of Islamic and Middle Eastern Finance and Management} 1(4), 285--303.
+\item Fama, E.~F. and French, K.~R. (2015). A five-factor asset pricing model. \emph{Journal of Financial Economics} 116(1), 1--22. \url{https://doi.org/10.1016/j.jfineco.2014.10.010}.
+\item Hoepner, A.~G.~F., Rammal, H.~G. and Rezec, M. (2011). Islamic mutual funds' financial performance and international investment style: evidence from 20 countries. \emph{European Journal of Finance} 17(9--10), 829--850. \url{https://doi.org/10.1080/1351847X.2010.538521}.
+\item Lo, A.~W. (2002). The statistics of Sharpe ratios. \emph{Financial Analysts Journal} 58(4), 36--52. \url{https://doi.org/10.2469/faj.v58.n4.2453}.
+\item Newey, W.~K. and West, K.~D. (1987). A simple, positive semi-definite, heteroskedasticity and autocorrelation consistent covariance matrix. \emph{Econometrica} 55(3), 703--708. \url{https://www.jstor.org/stable/1913610}.
+\end{itemize}
+
+\paragraph{Evidence still missing.} (1) Direct links to the prospectuses, statements of additional information and annual reports named above, and to the WSHR audit certificate for the first half of 2026: the facts were read from these documents, but their addresses were not recorded. (2) Assets of IAU and SGOL come from a secondary source (24/7 Wall St., July 2026), and the SGOL figure is marked in the facts file as needing confirmation on the issuer's page.
+
+\section{Glossary}
+
+\begin{description}[itemsep=1pt,leftmargin=0.3cm,font=\normalfont\bfseries]
+\item[AAOIFI] Accounting and Auditing Organization for Islamic Financial Institutions, the main standard-setter for Islamic finance.
+\item[Active fund] A fund whose managers choose its holdings, rather than copying an index.
+\item[All-in cost] Everything a Canadian pays per year to hold a fund: MER, purification, withholding taxes, currency conversion and trading spread.
+\item[Bid-ask spread] The gap between the price at which you can buy and the price at which you can sell.
+\item[Correlation] How closely two funds move together, from $-1$ to $+1$.
+\item[Drawdown] A fall from a previous peak.
+\item[Gharar] Excessive uncertainty in a contract, prohibited in Islamic law.
+\item[Ijarah] A lease; also the most common sukuk structure.
+\item[MER] Management expense ratio: the fund's yearly fee.
+\item[Murabaha] A cost-plus sale; also used by some funds to hold cash.
+\item[Norbert's gambit] A cheap way to convert CAD to USD by buying a dual-listed ETF in one currency and selling it in the other.
+\item[Purification] Giving to charity the part of a dividend that comes from prohibited income.
+\item[Riba] Interest, or any increase charged on a loan; prohibited.
+\item[Sukuk] Islamic investment certificates representing ownership of an asset or venture and its income.
+\item[Tracking difference] A fund's return minus its index's return.
+\item[Volatility] The typical size of a fund's yearly swings (annualized standard deviation of daily returns).
+\item[Wakala] An agency contract; used by some funds to place cash.
+\end{description}
+
+\section{Disclosures and use of AI}\label{sec:disclose}
+
+The author holds a personal position in HLAL, one of the funds studied, and is on Manzil's waiting list for a chequing account; Manzil sponsors MNZL. No fund sponsor was consulted, paid for or reviewed this report. The author used Claude (Anthropic) for help with code, data collection and drafting; all decisions, checks and interpretations are the author's. This report is research and education, not financial, tax, legal or religious advice. The author is not registered with the Autorit\'e des march\'es financiers or any other securities regulator as an adviser or dealer, and the goal rankings are general findings, not recommendations suited to any one person.

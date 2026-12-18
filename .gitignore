@@ -1,0 +1,15 @@
+# Downloaded data: re-create with the download scripts (Yahoo data may not be redistributed)
+data/
+sec/
+# Build folder and rebuilt PDF
+build/
+paper/halal_etf_report_v8_rebuilt.pdf
+paper/profiles/
+paper/fig1_goal_portfolios.png
+paper/fig2_all_in_cost.png
+# Python and system files
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+venv/

@@ -1,0 +1,11 @@
+portfolio,total_return_%,annual_return_%,volatility_%,max_drawdown_%,worst_month_%,worst_12m_%,positive_months_%,return_per_unit_risk (info only)
+PRESERVE-a cash 0%,0.0,0.0,0.0,0.0,0.0,0.0,0,
+PRESERVE-b SPSK,8.8,2.9,7.6,-6.4,-2.9,-3.9,61,0.38
+PRESERVE-c 50 SPSK / 50 cash,4.4,1.5,3.8,-3.2,-1.4,-2.0,61,0.38
+CORE WSHR,39.2,11.8,10.7,-11.2,-6.9,-2.1,75,1.1
+CORE (ALT) SPUS,66.8,18.8,19.7,-23.7,-8.4,-3.5,64,0.95
+BALANCED 60 WSHR/20 SPSK/20 GLDM,42.8,12.7,8.9,-8.7,-6.1,4.5,81,1.44
+BALANCED (ALT) 60 SPUS/20 SPSK/20 GLDM,60.2,17.2,14.3,-14.1,-4.2,1.4,67,1.2
+AGGRESSIVE SPUS,66.8,18.8,19.7,-23.7,-8.4,-3.5,64,0.95
+AGGRESSIVE (ALT) SPWO,53.0,15.4,22.5,-24.3,-8.9,-2.9,64,0.68
+REFERENCE 60 ACWI/40 BND (not halal),43.4,12.9,10.9,-11.0,-3.1,5.1,75,1.18

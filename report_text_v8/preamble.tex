@@ -1,0 +1,262 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1.05in,top=1.1in,headheight=14pt,headsep=18pt]{geometry}
+% ---- Typography (SIL Open Font Licence, bundled in fonts/): Source Serif 4 text, Source Sans 3 headings and tables, IBM Plex Mono for file names ----
+\usepackage{fontspec}
+\setmainfont{SourceSerif4}[Path=./fonts/, Extension=.otf, UprightFont=*-Regular, ItalicFont=*-It,
+  BoldFont=*-Semibold, BoldItalicFont=*-SemiboldIt, Numbers={Lining}, Scale=1.045, RawFeature={-calt}]
+\setsansfont{SourceSans3}[Path=./fonts/, Extension=.otf, UprightFont=*-Regular, ItalicFont=*-It,
+  BoldFont=*-Semibold, BoldItalicFont=*-SemiboldIt, Numbers={Lining,Monospaced}, Scale=1.0]
+\setmonofont{IBMPlexMono}[Path=./fonts/, Extension=.ttf, UprightFont=*-Regular, ItalicFont=*-Italic, BoldFont=*-Bold, Scale=0.88]
+\usepackage{microtype}
+\usepackage{booktabs}
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage[table]{xcolor}
+\usepackage{setspace}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{etoolbox}
+\usepackage[most]{tcolorbox}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xurl}
+\usepackage{tocloft}
+\renewcommand{\cftsecfont}{\normalfont}\renewcommand{\cftsecpagefont}{\normalfont}
+\renewcommand{\cftpartfont}{\sffamily\bfseries}\renewcommand{\cftpartpagefont}{\sffamily\bfseries}
+\setlength{\cftbeforesecskip}{1.5pt}\setlength{\cftbeforepartskip}{9pt}
+\renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}
+\renewcommand{\cfttoctitlefont}{\sffamily\Large\bfseries}
+\usepackage{caption}
+\usepackage[section]{placeins}
+\usepackage{float}
+\setstretch{1.2}
+\setlength{\parskip}{4pt}
+\setlength{\parindent}{0pt}
+\widowpenalty=10000
+\clubpenalty=10000
+\emergencystretch=1.5em
+
+% ---- Colour: near-black text, one accent (navy) for rules and small details ----
+\definecolor{iirblue}{HTML}{173B5E}
+\definecolor{iirink}{HTML}{1A1A1A}
+\definecolor{iirmuted}{HTML}{555555}
+\definecolor{iirrule}{HTML}{9A9A9A}
+% kept so chart-related names still resolve; not used for panels
+\definecolor{iirteal}{HTML}{173B5E}
+\definecolor{iiramber}{HTML}{173B5E}
+\definecolor{iirgrey}{HTML}{DDDDDD}
+\definecolor{iirlight}{HTML}{FFFFFF}
+\definecolor{iirsand}{HTML}{FFFFFF}
+\definecolor{iirgreen}{HTML}{173B5E}
+\color{iirink}
+
+% ---- Tables and captions: Source Sans 3, booktabs rules, no fills ----
+\AtBeginEnvironment{tabular}{\sffamily}
+\AtBeginEnvironment{tabularx}{\sffamily}
+\captionsetup{font={small},labelfont={bf,sf},labelsep=period,justification=raggedright,singlelinecheck=false,skip=4pt}
+\renewcommand{\arraystretch}{1.15}
+\setlength{\heavyrulewidth}{0.7pt}
+\setlength{\lightrulewidth}{0.35pt}
+\setlength{\cmidrulewidth}{0.35pt}
+
+% ---- Headings: Source Sans 3, numbered, black; the number in the accent colour ----
+\titleformat{\part}[display]{\normalfont\sffamily}{\large Part~\thepart}{6pt}{\fontsize{26}{31}\selectfont\bfseries}[\vspace{4pt}{\color{iirblue}\titlerule[0.8pt]}]
+\titlespacing*{\part}{0pt}{0pt}{18pt}
+\titleformat{\section}{\normalfont\sffamily\Large\bfseries}{{\color{iirblue}\thesection}}{0.7em}{}
+\titlespacing*{\section}{0pt}{16pt}{6pt}
+\titleformat{\subsection}{\normalfont\sffamily\large\bfseries}{\thesubsection}{0.6em}{}
+\titlespacing*{\subsection}{0pt}{10pt}{3pt}
+\titleformat{\paragraph}[runin]{\normalfont\sffamily\bfseries}{}{0pt}{}
+\titlespacing*{\paragraph}{0pt}{6pt}{0.6em}
+\renewcommand{\sectionmark}[1]{\markright{\thesection\quad #1}}
+
+% ---- Former panels, now set with rules and whitespace only ----
+% fact box: a ruled block (heavy rule above, light rule below), no fill
+\newtcolorbox{factbox}{enhanced,frame hidden,interior hidden,borderline north={0.7pt}{0pt}{black},borderline south={0.35pt}{0pt}{black},
+  left=0pt,right=0pt,top=4pt,bottom=3pt,arc=0pt,fontupper=\small,before skip=4pt,after skip=6pt,before upper={\renewcommand{\arraystretch}{1.02}}}
+% verdict: plain text under a thin rule
+\newtcolorbox{verdict}{enhanced,frame hidden,interior hidden,borderline north={0.35pt}{0pt}{iirrule},
+  left=0pt,right=0pt,top=5pt,bottom=2pt,arc=0pt,fontupper=\small,before skip=6pt,after skip=6pt}
+% key blocks: a run-in sans heading and the content, separated by space and a short accent rule
+\newenvironment{keybox}[1]{\par\addvspace{10pt}\noindent{\color{iirblue}\rule{2.2em}{1.2pt}}\par\nobreak\vspace{3pt}%
+  {\sffamily\bfseries\large #1\par}\nobreak\vspace{4pt}}{\par\addvspace{8pt}}
+% worked examples: indented, small, with a sans run-in title
+\newenvironment{example}[1]{\par\addvspace{6pt}\begin{list}{}{\leftmargin=1.5em\rightmargin=1.5em}\item[]\small{\sffamily\bfseries #1.}\ }{\end{list}\par\addvspace{6pt}}
+
+% ---- Publication identity (one place to change) ----
+\newcommand{\pubseries}{IIR Research Report}
+\newcommand{\pubno}{2026-07}
+\newcommand{\pubversion}{Version 8 (draft), 18 December 2026}
+\newcommand{\pubdata}{Market data to 10 December 2026}
+\newcommand{\pubrepo}{\url{https://github.com/Azhan-Amc/Halal-ETF-Report-2026}}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\sffamily\small\color{iirmuted}The Halal ETF Report 2026}
+\fancyhead[R]{\sffamily\small\color{iirmuted}\nouppercase{\rightmark}}
+\fancyfoot[C]{\sffamily\small\color{iirmuted}\thepage}
+\renewcommand{\headrulewidth}{0.35pt}
+\renewcommand{\headrule}{{\color{iirrule}\hrule height\headrulewidth}}
+\fancypagestyle{plain}{\fancyhf{}\fancyfoot[C]{\sffamily\small\color{iirmuted}\thepage}\renewcommand{\headrulewidth}{0pt}}
+
+\begin{document}
+
+% ---------------- Title page ----------------
+\begin{titlepage}
+\thispagestyle{empty}
+{\sffamily\small\color{iirmuted}Islamic Investment Research \hfill \pubseries\ \pubno\par}
+\vspace{2pt}{\color{iirblue}\rule{\linewidth}{0.8pt}}\par
+\vspace*{3.2cm}
+{\fontsize{34}{40}\selectfont\sffamily\bfseries The Halal ETF Report 2026\par}
+\vspace{0.5cm}
+{\fontsize{16}{22}\selectfont Every halal ETF a Canadian can buy: how it works,\\ what it really costs, and which goal it fits\par}
+\vspace{0.7cm}
+{\large\color{iirmuted}A quantitative and structural analysis of the 15 halal exchange-traded funds and gold trusts available to Canadian investors\par}
+\vspace{2.2cm}
+{\large Mohammad Azhan Chowdhry\par}
+\vspace{2pt}
+{\color{iirmuted}Independent researcher, Islamic Investment Research, Montr\'eal\\ORCID 0009-0002-6599-5574\par}
+\vfill
+{\small\color{iirmuted}Annual reference report \,$\cdot$\, Canada \,$\cdot$\, December 2026\\
+15 funds, four pages each \,$\cdot$\, 11 original studies \,$\cdot$\, 148 SEC filings examined \,$\cdot$\, 23 Python scripts, published\\
+\pubversion \,$\cdot$\, \pubdata\\
+islamicinvestmentresearch.com \,$\cdot$\, Code and data: \pubrepo\par}
+\vspace{10pt}{\color{iirrule}\rule{\linewidth}{0.35pt}}\par\vspace{4pt}
+{\footnotesize\color{iirmuted} Research and education only. Not financial, tax, legal or religious advice; the author is not a registered adviser or dealer. Fund facts change: check each fund's own documents before investing, and ask a qualified scholar about any question of Shariah compliance. The author holds HLAL and is on Manzil's waiting list for a chequing account; see the disclosures in Appendix~\ref{sec:disclose}.\par}
+\end{titlepage}
+
+% ---------------- Executive summary (2 pages) ----------------
+\section*{Executive summary}
+\addcontentsline{toc}{section}{Executive summary}\markright{Executive summary}
+{\large This report studies all 15 halal exchange-traded funds and physical gold trusts that a Canadian retail investor can buy, from the point of view of a Canadian holder: in Canadian dollars, after every cost, and with each fund's Shariah supervision documented from its own filings.\par}
+\vspace{4pt}
+\begin{keybox}{Five principal findings}
+\begin{enumerate}[leftmargin=*,itemsep=4pt,label=\textbf{\arabic*}]
+\item \textbf{For a Canadian, the cost outside the MER is often larger than the MER.} Once currency conversion, withholding tax, purification and trading spreads are counted, the estimated yearly cost in a TFSA through a standard account runs from 0.40\% (GLDM) to 2.28\% (SPSK): 1.4 to 4.6 times the stated fee. For the high-yield funds, the account and the conversion route matter more than the choice of fund (Sections~\ref{sec:costs} and~\ref{sec:cost20}).
+\item \textbf{Halal screening has not yet shown a measurable cost or benefit.} No fund's gap with its conventional market is statistically significant. SPUS led the S\&P~500 by 2.1 points a year over seven years (95\% range $-$1.6 to $+$5.7), and 77\% of that lead came from its sector mix: more technology, no banks or insurers (Sections~\ref{sec:vsmarket}, \ref{sec:tilt} and~\ref{sec:factors}).
+\item \textbf{The large US halal funds are close to the same portfolio, and are becoming more concentrated.} SPUS and HLAL hold 84\% in common. SPUS's ten largest holdings rose from 41\% of the fund in 2020 to 57\% in 2026 (Sections~\ref{sec:overlap} and~\ref{sec:conc}).
+\item \textbf{No halal holding protected in all four market falls since 2019.} The sukuk fund lost 14.8\% in Canadian dollars from May 2020 to June 2022, and gold's correlation with halal stocks rose from 0.16 in calm weeks to 0.42 in crash weeks. For money needed within three years, non-interest-bearing cash remains the only holding that cannot fall (Sections~\ref{sec:crash} and~\ref{sec:div}).
+\item \textbf{The funds' Shariah policies hold in their regulatory filings, as far as quarterly snapshots can show.} In 148 quarterly SEC portfolio reports of the eleven US-listed funds (2020--2026), none showed a security on loan or any borrowing, and no equity fund held a Treasury bill, money-market fund or other debt-type security. In the sukuk fund, no holding is a Treasury or money-market instrument, but about a tenth of its holdings cannot be confirmed as sukuk from the filings alone (Section~\ref{sec:nport}).
+\end{enumerate}
+\end{keybox}
+
+\begin{keybox}{Best fund for each investor goal (December 2026)}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\linewidth}{@{}p{3.2cm}p{3.9cm}X@{}}
+\textbf{Goal} & \textbf{Best fund (quality score)} & \textbf{Why, in one line} \\
+\midrule
+Preserve (0--3 years) & Cash at 0\%; no ETF qualifies & SPSK is the closest fund but broke this report's 10\% loss limit (May 2020 -- June 2022) \\
+Income & None qualifies yet & SPRE is too volatile; AMEI has paid no distribution yet \\
+Core growth & WSHR (70); MNZL second (65) & Calm, very diversified, priced in CAD. Without the concentration rule: SPUS (85) \\
+Aggressive growth & SPUS (85) & Largest, most liquid, best-supervised; heavy in technology \\
+Diversifier & GLDM (24; 70 before the Shariah gate) & Same gold as IAU and SGOL at the lowest fee; screened, not certified \\
+\end{tabularx}
+{\footnotesize\color{iirmuted} General research findings, not recommendations for any one person. Goals and scores follow rules written before the data (Appendix~\ref{sec:method}); full ranking in Section~\ref{sec:best}. Quality scores measure documented Shariah governance and investment quality; they are not religious rulings. The gold trusts' cap means they have no Shariah board or audit of their own, not that gold is impermissible.\par}
+\end{keybox}
+
+\section*{What this report contributes, and how it was built}
+\addcontentsline{toc}{section}{What this report contributes, and how it was built}\markright{What this report contributes, and how it was built}
+\begin{keybox}{Contributions}
+\small
+\begin{itemize}[leftmargin=*,itemsep=0pt,topsep=1pt]
+\item \textbf{The whole Canadian halal ETF universe, made comparable:} 15 funds, same dates, same currency, same rules; a four-page chapter each (Part~\ref{part:funds}).
+\item \textbf{An all-in cost model for Canadians:} fees, withholding tax, conversion, spreads and purification, by account and conversion route (Section~\ref{sec:costs}).
+\item \textbf{A Shariah governance scorecard with a governance gate,} scored from public documents. It describes documented governance; it is not a religious ruling (Appendix~\ref{sec:method}).
+\item \textbf{Eleven original studies} with statistical tests, attribution and regulatory filings, including a check of 148 quarterly SEC N-PORT reports for lending, borrowing and debt-type holdings (Part~\ref{part:research}).
+\item \textbf{A published, reproducible pipeline and dataset:} every table and figure can be rebuilt, every number traced to its source.
+\end{itemize}
+\end{keybox}
+
+\begin{keybox}{How the study was built}
+\footnotesize
+\begin{tabularx}{\linewidth}{@{}>{\bfseries}p{2.9cm}X@{}}
+Data collection & Daily prices, distributions and USD/CAD (Yahoo Finance) to 10 Dec.\ 2026; 148 SEC N-PORT filings in XML (May 2020 -- Aug.\ 2026); fund sector profiles; Fama--French factors (Kenneth French data library); prospectuses, annual reports and Shariah certificates, each recorded with its source. \\
+Cleaning & Total-return series adjusted for distributions and converted to CAD; erroneous prints removed by a fixed rule; holdings parsed from XML with dates kept. \\
+Measurement & Risk, drawdowns, correlations, concentration (top ten, effective holdings), overlap, distribution history, all-in Canadian cost. \\
+Testing & Newey-West (HAC) regressions against conventional markets; sector attribution; Fama--French five factors plus momentum; crash windows; currency decomposition; screen-turnover tests. \\
+Governance & Goal rules and scorecard written before any return was computed; every later change logged with its reason (Appendix~\ref{sec:method}). \\
+Automation & 23 Python scripts numbered 01--29 by step (pandas, NumPy, matplotlib; gaps are retired numbers); every result written to files; this document built from those files, not typed; one command rebuilds the whole report. \\
+Types of number & \textit{Observed}: prices, holdings, filing contents, published fees. \textit{Estimated}: risk, regression and factor results (with confidence ranges), all-in costs. \textit{Assumed}: purification of 5\% for MNZL and UMMA (no rate published), conversion at 1.5\% each way, spreads for funds that publish none; each is labelled where used. \\
+\end{tabularx}
+\end{keybox}
+
+
+
+\clearpage
+\section*{How to read this report}
+\addcontentsline{toc}{section}{How to read this report}\markright{How to read this report}
+The report is written to be read in parts. Three reading paths:
+
+\begin{keybox}{Three ways in}
+\small
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash\bfseries}p{3.0cm}>{\raggedright\arraybackslash}X@{}}
+If you invest your own savings & What makes a fund halal (Part~\ref{part:primer}, Sections~\ref{sec:screen}--\ref{sec:alts}) $\rightarrow$ what is different for a Canadian (Section~\ref{sec:cdn}) $\rightarrow$ what each fund really costs (Section~\ref{sec:costs}) $\rightarrow$ the best fund for each goal (Section~\ref{sec:best}) $\rightarrow$ the chapter on any fund you consider (Part~\ref{part:funds}) $\rightarrow$ goal portfolios (Section~\ref{sec:portfolios}). \\
+If you are a researcher & The research questions below $\rightarrow$ the eleven studies (Part~\ref{part:research}) $\rightarrow$ method, rules and every change made after the first look at the data (Appendix~\ref{sec:method}) $\rightarrow$ limitations (Section~\ref{sec:limits}) $\rightarrow$ sources (Appendix~\ref{sec:sources}). \\
+If you work in the industry & The executive summary $\rightarrow$ how the study was built (previous page) $\rightarrow$ the six league tables (Part~\ref{part:rank}) $\rightarrow$ the Shariah filings study (Section~\ref{sec:nport}) $\rightarrow$ any fund chapter; its fourth page gives due diligence from the fund's legal filings. \\
+\end{tabularx}
+\end{keybox}
+
+\begin{keybox}{Research questions and where they are answered}
+\small
+\renewcommand{\arraystretch}{1.18}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{6.9cm}>{\raggedright\arraybackslash}Xr@{}}
+\textbf{Question} & \textbf{Short answer} & \textbf{Section} \\
+\midrule
+Does halal screening cost or earn returns? & No significant gap for any fund so far & \ref{sec:vsmarket} \\
+Where does the largest fund's lead come from? & Mostly sector mix (77\%), not stock picking & \ref{sec:tilt} \\
+How do halal funds behave in market crashes? & They fall about as much as the market & \ref{sec:crash} \\
+Do gold and sukuk protect when it matters? & They diversify, least of all in crashes & \ref{sec:div} \\
+How much do the funds overlap? & SPUS and HLAL: 84\% the same portfolio & \ref{sec:overlap} \\
+Is concentration rising? & Yes: SPUS's top ten from 41\% to 57\% & \ref{sec:conc} \\
+What do costs outside the MER add up to? & \$1{,}000 to \$6{,}300 on \$10{,}000 over 20 years & \ref{sec:cost20} \\
+What did the US dollar do for a Canadian? & Added 0.7 to 2.4 points a year & \ref{sec:fx} \\
+Do the Shariah policies hold in the filings? & Yes, in 148 quarterly snapshots of 11 funds; part of the sukuk fund cannot be confirmed by name & \ref{sec:nport} \\
+Do screens force sales after market falls? & No evidence; single reviews can move a tenth of a fund & \ref{sec:turnover} \\
+Is halal screening a factor tilt? & US funds lean to growth, not to quality & \ref{sec:factors} \\
+\end{tabularx}
+\end{keybox}
+
+\clearpage
+\tableofcontents
+\clearpage
+
+% ---------------- Abstract and key findings ----------------
+\section*{Abstract}
+\addcontentsline{toc}{section}{Abstract}\markright{Abstract}
+{\small This report studies every halal exchange-traded fund a Canadian retail investor can buy: twelve Shariah-screened equity, real-estate and sukuk ETFs and three physical gold trusts. For each fund it documents the index method, the Shariah supervision and purification, the holdings, the risk, the true yearly cost for a Canadian once currency conversion, withholding tax, purification and spreads are counted, and a quality score built on rules fixed before any return was computed. It ranks the funds six ways and assigns each to one of five investor goals, from preserving capital to aggressive growth. Eleven original studies follow. No halal fund's gap with its conventional market is statistically significant, although a few years of data cannot rule out differences of one or two points a year; about three-quarters of the largest fund's average lead over the S\&P~500 comes from its tilt toward technology and away from financials, and in factor terms the US halal funds are growth funds, not quality funds. The US halal funds overlap heavily (SPUS and HLAL are 84\% the same portfolio) and have become steadily more concentrated since 2020. Gold and sukuk diversify, but their correlation with halal stocks rises in crashes, and no halal holding protected in all four market falls since 2019. In 148 quarterly SEC portfolio reports of the eleven US-listed funds, none showed a security on loan or any borrowing, and no equity fund held a debt-type security; there is no sign that the screens force sales after market falls, although single index reviews can remove a tenth of a fund at once. For a Canadian, a weaker Canadian dollar added 0.7 to 2.4 points a year and cushioned the large crashes, while for the sukuk fund the currency is most of the risk. Costs outside the MER multiply the stated fee by 1.4 to 4.6 times for a Canadian in a TFSA. Data run to 10 December 2026.\par}
+
+\begin{keybox}{The study at a glance}
+\small
+\begin{tabularx}{\linewidth}{@{}>{\bfseries}p{3.3cm}X@{}}
+Universe & All 15 funds a Canadian retail investor can buy: 12 halal ETFs and 3 physical gold trusts (1 listed in Canada, 14 in the US). \\
+Data & Daily total-return prices and distributions (Yahoo Finance) to 10 Dec.\ 2026; USD/CAD (Yahoo Finance CAD=X); 148 quarterly SEC Form N-PORT filings, May 2020--Aug.\ 2026; Fama--French factors to 30 Oct.\ 2026; prospectuses, annual reports and Shariah certificates. \\
+Methods & Newey-West (HAC) regressions; sector and Fama--French five-factor-plus-momentum attribution; crash-window, rolling-correlation and currency decompositions; portfolio simulations in Canadian dollars after each fund's ongoing costs (rebalancing trades not charged). \\
+Governance & Goal rules and scorecard written before the data; every later change logged in Appendix~A. \\
+Reproducibility & 23 Python scripts numbered 01--29 by step (pandas, NumPy, matplotlib; gaps are retired numbers) rebuild every table and figure from the raw downloads. \\
+\end{tabularx}
+\end{keybox}
+
+\section*{Key findings}
+\addcontentsline{toc}{section}{Key findings}\markright{Key findings}
+
+\begin{keybox}{Twelve things every Canadian halal investor should know}
+\begin{enumerate}[leftmargin=*,itemsep=3pt]
+\item \textbf{There are 15 halal ETFs and gold trusts a Canadian can buy}, but only one, WSHR, is listed in Canada and priced in Canadian dollars. The other eleven ETFs and the three gold trusts trade in US dollars.
+\item \textbf{The MER is not what you pay.} Once currency conversion, withholding tax, purification and trading spreads are counted, a Canadian holding these funds in a TFSA through a standard account pays 1.4 to 4.6 times the MER. Over 20 years, these hidden costs take \$1{,}000 to \$6{,}300 of a \$10{,}000 investment (Section~\ref{sec:cost20}).
+\item \textbf{The data cannot yet say whether halal screening costs or earns returns.} No fund's gap with its conventional market is statistically significant. SPUS led the S\&P~500 by 2.1 points a year over seven years, but the 95\% range runs from $-$1.6 to $+$5.7: a real effect of one or two points a year could hide inside it (Section~\ref{sec:vsmarket}).
+\item \textbf{The halal edge was a sector mix, not stock picking.} Of SPUS's 2.07-point yearly lead, 1.27 points came from holding more technology and 0.32 from holding no banks or insurers: 77\% of the lead. What is left is indistinguishable from zero. In factor terms SPUS and HLAL lean against cheap ``value'' stocks but show no quality tilt; only WSHR, built for it, does. When technology lags, the same mix will cost returns (Sections~\ref{sec:tilt} and~\ref{sec:factors}).
+\item \textbf{The US halal funds are nearly the same portfolio.} SPUS and HLAL hold 84\% in common, and SPUS and MNZL 62\%. Owning two of them adds fees, not diversification (Section~\ref{sec:overlap}).
+\item \textbf{They are becoming more concentrated.} SPUS's ten largest holdings rose from 41\% of the fund in 2020 to 57\% in 2026, HLAL's from 40\% to 58\% (Section~\ref{sec:conc}).
+\item \textbf{No halal ETF reliably preserves capital.} For a Canadian, the sukuk fund (SPSK) lost 14.8\% from May 2020 to June 2022: the rising Canadian dollar, then the 2022 rate shock (10.2\% in US dollars in that crash). Over the last three years alone its worst fall was 6.4\% after costs; the goal rule uses the whole history. For money needed within three years, cash at 0\% is still the only halal option that cannot fall.
+\item \textbf{No halal ETF is a true income fund yet.} The REIT fund (SPRE) pays 4.3\% but falls like a stock fund (33\% from its peak). The one income-focused ETF (AMEI) has not paid a distribution yet.
+\item \textbf{Gold and sukuk diversify, but least when it matters.} Gold's weekly correlation with SPUS is 0.16 in calm weeks and 0.42 in crash weeks; it fell 15.5\% in the late-2026 selloff. No North American gold ETF has a formal Shariah certificate: they are screened, not certified (Section~\ref{sec:div}).
+\item \textbf{The Shariah policies hold in practice, within what quarterly filings can show.} In 148 quarterly SEC portfolio reports of the eleven US-listed funds since 2020, none showed a security on loan or any borrowing, and no equity fund held a debt-type security. Most of the sukuk fund's holdings are named sukuk; about a tenth cannot be confirmed from the filings (Section~\ref{sec:nport}).
+\item \textbf{For a Canadian, the US dollar matters as much as the fund.} The weaker Canadian dollar added 0.7 to 2.4 points a year and softened the 2020 and 2022 crashes by about 6 points; for the sukuk fund, currency is most of the risk (5.8\% volatility in CAD against 3.4\% in USD) (Section~\ref{sec:fx}).
+\item \textbf{Some funds trail their own index by far more than their fee.} The halal technology fund (SPTE) trailed its index by 3.35 points a year over three years, against a 0.55\% fee.
+\end{enumerate}
+\end{keybox}
+
+\clearpage
+

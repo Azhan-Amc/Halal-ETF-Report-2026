@@ -1,0 +1,16 @@
+ticker,bucket,horizon_years,yield_12m_%,MER_%,purification_%,TFSA_US_withholding_%,fund_foreign_withholding_%,spread_used_%,spread_source,est_spread_% (info only),published_spread_%,spread_cost_per_year_%,FX_standard_per_year_%,FX_low_cost_per_year_%,ALL_IN_standard_%,ALL_IN_low_cost_FX_%,ALL_IN_RRSP_low_cost_%,all_in_vs_MER_x,purification_rate_status,rank_by_MER_in_bucket,rank_by_all_in_in_bucket
+WSHR,G3 (lower-risk),10,1.73,0.565,0.028,0.0,0.208,0.15,"assumed (Canadian listing, ~20k units/day)",0.553,,0.015,0.0,0.0,0.815,0.815,0.815,1.44,published,5,2
+MNZL,G3 Core growth,10,0.03,0.4,0.002,0.004,0.0,0.3,assumed (AUM < US$50M),0.607,,0.03,0.3,0.02,0.736,0.456,0.452,1.84,assumed: 5% of dividends (no rate published),1,1
+SPUS,G3 Core growth,10,0.59,0.45,0.011,0.088,0.001,0.02,"published (SP Funds, Aug 2026)",0.471,0.02,0.002,0.3,0.02,0.852,0.572,0.484,1.89,published,2,3
+HLAL,G3 Core growth,10,0.42,0.5,0.021,0.063,0.001,0.1,assumed (AUM >= US$50M),0.435,,0.01,0.3,0.02,0.895,0.615,0.552,1.79,published,3,4
+SPWO,G4 Aggressive,10,1.2,0.55,0.019,0.18,0.12,0.14,"published (SP Funds, Aug 2026)",0.846,0.14,0.014,0.3,0.02,1.183,0.903,0.723,2.15,published,1,2
+UMMA,G4 Aggressive,10,0.86,0.65,0.043,0.129,0.086,0.1,assumed (AUM >= US$50M),0.546,,0.01,0.3,0.02,1.218,0.938,0.809,1.87,assumed: 5% of dividends (no rate published),3,3
+SPTE,G4 Aggressive,10,0.87,0.55,0.02,0.13,0.039,0.38,"published (SP Funds, Aug 2026)",0.765,0.38,0.038,0.3,0.02,1.077,0.797,0.667,1.96,published,1,1
+AMGR,G3 Core growth,10,0.0,0.61,0.0,0.0,0.0,0.3,assumed (AUM < US$50M),0.544,,0.03,0.3,0.02,0.94,0.66,0.66,1.54,no distribution yet,6,5
+AMEM,G3 Core growth,10,0.0,0.91,0.0,0.0,0.0,0.3,assumed (AUM < US$50M),3.703,,0.03,0.3,0.02,1.24,0.96,0.96,1.36,no distribution yet,8,7
+AMEI,G3 (lower-risk),10,0.0,0.76,0.0,0.0,0.0,0.3,assumed (AUM < US$50M),0.404,,0.03,0.3,0.02,1.09,0.81,0.81,1.43,no distribution yet,7,6
+SPRE,G3 Core growth,10,4.32,0.5,0.022,0.648,0.216,0.3,"published (SP Funds, Aug 2026)",0.322,0.3,0.03,0.3,0.02,1.716,1.436,0.788,3.43,published,3,8
+SPSK,G1 Preserve,3,5.07,0.5,0.0,0.761,0.0,0.05,"published (SP Funds, Aug 2026)",0.201,0.05,0.017,1.0,0.067,2.277,1.344,0.583,4.55,none required (asset-based sukuk),1,1
+GLDM,G5 Diversifier,10,0.0,0.1,0.0,0.0,0.0,0.03,assumed (very heavily traded gold trust),0.634,,0.003,0.3,0.02,0.403,0.123,0.123,4.03,no income (gold),1,1
+IAU,G5 Diversifier,10,0.0,0.25,0.0,0.0,0.0,0.03,assumed (very heavily traded gold trust),0.633,,0.003,0.3,0.02,0.553,0.273,0.273,2.21,no income (gold),3,3
+SGOL,G5 Diversifier,10,0.0,0.17,0.0,0.0,0.0,0.03,assumed (very heavily traded gold trust),0.628,,0.003,0.3,0.02,0.473,0.193,0.193,2.78,no income (gold),2,2

@@ -1,0 +1,13 @@
+ticker,as_of,index,nav_1y,index_1y,nav_3y_ann,index_3y_ann,nav_5y_ann,index_5y_ann,nav_since_inception_ann,index_since_inception_ann,td_3y,td_5y,td_since_inception,mer_pct,median_30d_spread_pct,source
+SPUS,2026-11-30,S&P 500 Shariah Industry Exclusions Index (SPSIEUT),7.96,7.93,19.64,19.32,12.13,11.55,16.78,16.39,0.32,0.58,0.39,0.45,0.02,sp-funds.com/spus (retrieved 2026-12-11)
+SPSK,2026-11-30,Dow Jones Sukuk Total Return Index (ex-Reinvestment),-1.12,-0.40,3.54,4.30,0.71,1.57,0.90,2.32,-0.76,-0.86,-1.42,0.50,0.06,sp-funds.com/spsk (retrieved 2026-12-11)
+SPRE,2026-11-30,S&P Global All Equity REIT Shariah Capped Index (SPERSCUT),-0.24,5.47,4.82,6.88,-2.02,-0.61,3.01,4.39,-2.06,-1.41,-1.38,0.50,0.27,sp-funds.com/spre (retrieved 2026-12-11)
+SPTE,2026-11-30,S&P Global 1200 Shariah IT (Sector) Capped TR,18.59,29.13,27.90,31.25,,,27.90,31.25,-3.35,,-3.35,0.55,0.48,sp-funds.com/spte (retrieved 2026-12-11)
+SPWO,2026-11-30,S&P DM Ex-U.S. & EM 50/50 Shariah Index,9.85,12.77,,,,,14.80,14.95,,,-0.15,0.55,0.37,sp-funds.com/spwo (retrieved 2026-12-11)
+HLAL,,FTSE Shariah USA Index,,,,,,,,,,,,0.50,,not available (issuer site blocked automated access)
+MNZL,,Russell IdealRatings Manzil Halal USA Broad Market Custom Index,,,,,,,,,,,,0.40,,not available (issuer page failed; fund < 1.1 years)
+WSHR,,DJIM Developed Markets Quality and Low Volatility Index (CAD),,,,,,,,,,,,0.565,,not available (Trackinsight shows no figure)
+UMMA,,loosely follows DJIM International Titans 100,,,,,,,,,,,,0.65,,not comparable (not a strict index fund)
+AMGR,,none (active),,,,,,,,,,,,0.61,,not applicable (active)
+AMEM,,none (active),,,,,,,,,,,,0.91,,not applicable (active)
+AMEI,,none (active),,,,,,,,,,,,0.76,,not applicable (active)
