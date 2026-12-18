@@ -1,5 +1,7 @@
 # The Halal ETF Report 2026
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25401125.svg)](https://doi.org/10.5281/zenodo.25401125)
+
 **Every halal ETF a Canadian can buy: how it works, what it really costs, and which goal it fits.**
 
 Mohammad Azhan Chowdhry, independent researcher, Montréal
@@ -97,9 +99,9 @@ Each published version is a tagged GitHub release (`v5`, `v6`, `v7`, ...). Data 
 
 ## Cite this work
 
-> Chowdhry, M. A. (2026). *The Halal ETF Report 2026: Every halal ETF a Canadian can buy* (IIR Research Report 2026-07, Version 8). https://github.com/Azhan-Amc/Halal-ETF-Report-2026
+> Chowdhry, M. A. (2026). *The Halal ETF Report 2026: Every halal ETF a Canadian can buy* (IIR Research Report 2026-07, Version 8). Zenodo. https://doi.org/10.5281/zenodo.25401125
 
-A `CITATION.cff` file is included, so GitHub's "Cite this repository" button gives the reference in APA or BibTeX.
+Code and data: https://github.com/Azhan-Amc/Halal-ETF-Report-2026. A `CITATION.cff` file is included, so GitHub's "Cite this repository" button gives the reference in APA or BibTeX.
 
 ## Disclosures
 
