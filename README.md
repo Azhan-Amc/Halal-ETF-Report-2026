@@ -1,5 +1,7 @@
 # The Halal ETF Report 2026
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25579388.svg)](https://doi.org/10.5281/zenodo.25579388)
+
 > **Draft under issuer review.** Version 8.2 (21 December 2026) corrects factual errors in version 8, so please use it instead. The fund sponsors were sent their chapters and invited to correct facts by 4 January 2027. The final version follows after that date. What changed is listed in [`VERSIONS.md`](VERSIONS.md).
 
 **The halal ETFs a Canadian can buy: how they work, what they really cost, and which goal they fit.**
@@ -100,9 +102,9 @@ Each published version is a tagged GitHub release (`v8`, `v8.2`, ...). Data rele
 
 ## Cite this work
 
-> Chowdhry, M. A. (2026). *The Halal ETF Report 2026: The halal ETFs a Canadian can buy* (IIR Research Report 2026-07, Version 8.2, draft). https://github.com/Azhan-Amc/Halal-ETF-Report-2026
+> Chowdhry, M. A. (2026). *The Halal ETF Report 2026: The halal ETFs a Canadian can buy* (IIR Research Report 2026-07, Version 8.2, draft). Zenodo. https://doi.org/10.5281/zenodo.25579388
 
-Version 8, now superseded, is archived at https://doi.org/10.5281/zenodo.25401125. A `CITATION.cff` file is included, so GitHub's "Cite this repository" button gives the reference in APA or BibTeX.
+Code and data: https://github.com/Azhan-Amc/Halal-ETF-Report-2026. The DOI https://doi.org/10.5281/zenodo.25401124 always leads to the latest version. Version 8, now superseded, is archived at https://doi.org/10.5281/zenodo.25401125. A `CITATION.cff` file is included, so GitHub's "Cite this repository" button gives the reference in APA or BibTeX.
 
 ## Disclosures
 
