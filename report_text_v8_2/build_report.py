@@ -127,7 +127,7 @@ def fund_page(t):
     L.append(f"{{\\large\\itshape {d['tag']}\\par}}\\medskip")
     L.append("\\begin{factbox}")
     L.append("\\begin{tabularx}{\\linewidth}{@{}>{\\bfseries}p{3.1cm}>{\\raggedright\\arraybackslash}X>{\\bfseries}p{2.9cm}>{\\raggedright\\arraybackslash}X@{}}")
-    L.append(f"Issuer & {d['issuer']} & Launched & {d['launch']} \\\\")
+    L.append(f"Issuer & {d['issuer']} & Inception & {d['launch']} \\\\")
     L.append(f"Listing & {d['listing']} & MER & {mer} \\\\")
     L.append(f"Assets & {aum_s} & Holdings & {holdings_s} \\\\")
     L.append(f"Strategy & \\multicolumn{{3}}{{l}}{{\\parbox[t]{{12.2cm}}{{{d['strategy']}}}}} \\\\")

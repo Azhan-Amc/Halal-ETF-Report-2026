@@ -23,16 +23,19 @@ report cannot disagree. Run after the study scripts:  python3 28_build_data_rele
 """
 import hashlib
 import os
+import re
 import sys
 
 import pandas as pd
 
 SRC = sys.argv[1] if len(sys.argv) > 1 else "."
 OUT = os.path.join(SRC, "data_release")
-RELEASE = "2026-r1"                # edition year - release number (independent of the report version)
+RELEASE = "2026-r3"                # edition year - release number (independent of the report version)
+                                   # r2 (20 Dec. 2026): Shariah scores corrected for MNZL and the SP Funds (report v8.1, change G)
 DATA_TO = "2026-12-10"
 
-_text = sorted((d for d in os.listdir(SRC) if d.startswith("report_text_v") and d[13:].isdigit()), key=lambda d: int(d[13:]))
+_text = sorted((d for d in os.listdir(SRC) if re.fullmatch(r"report_text_v\d+(_\d+)?", d)),
+               key=lambda d: tuple(int(x) for x in d[13:].split("_")))   # v8 < v8_1 < v9
 if _text:                                   # the newest version's text folder holds fund names and issuers
     sys.path.insert(0, os.path.join(SRC, _text[-1]))
 from fund_text import FUNDS, ORDER  # noqa: E402  (fund names, issuers, listing, launch)
@@ -192,7 +195,7 @@ open(os.path.join(OUT, "DATA_DICTIONARY.md"), "w").write("\n".join(md) + "\n")
 
 # ---------------------------------------------------------------- workbook
 readme = pd.DataFrame({"The Halal ETF Report 2026 - data release": [
-    f"Data release {RELEASE} (edition 2026, release 1), data to {DATA_TO}. Releases are numbered independently of the report's versions and never change once published.",
+    f"Data release {RELEASE} (edition 2026, release {RELEASE.split('-r')[1]}), data to {DATA_TO}. Releases are numbered independently of the report's versions and never change once published.",
     "Author: Mohammad Azhan Chowdhry, Islamic Investment Research (ORCID 0009-0002-6599-5574).",
     "Every value is copied from the study's result files; see the Definitions sheet for units, sources and types.",
     "Research and education only; not investment advice. Check each fund's own documents before investing.",

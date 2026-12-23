@@ -1,4 +1,4 @@
-# Data dictionary: The Halal ETF Report 2026 (release 2026-r1)
+# Data dictionary: The Halal ETF Report 2026 (release 2026-r3)
 
 Data to 2026-12-10. Every value is copied from the study's result files; the step number says which script produced it.
 Type: **observed** (read from a source), **estimated** (computed, with sampling error), **assumed** (a stated assumption, labelled in the report).

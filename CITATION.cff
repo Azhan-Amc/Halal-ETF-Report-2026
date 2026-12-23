@@ -1,10 +1,9 @@
 cff-version: 1.2.0
 message: "If you use this study, please cite it as below."
-title: "The Halal ETF Report 2026: Every halal ETF a Canadian can buy"
-version: "8"
-date-released: 2026-12-18
+title: "The Halal ETF Report 2026: The halal ETFs a Canadian can buy"
+version: "8.2"
+date-released: 2026-12-23
 type: software
-doi: "10.5281/zenodo.25401125"
 authors:
   - family-names: Chowdhry
     given-names: Mohammad Azhan
@@ -14,7 +13,7 @@ repository-code: "https://github.com/Azhan-Amc/Halal-ETF-Report-2026"
 identifiers:
   - type: doi
     value: "10.5281/zenodo.25401125"
-    description: "Zenodo archive of release v8"
+    description: "Zenodo archive of version 8 (superseded)"
 license: MIT
 keywords:
   - Islamic finance

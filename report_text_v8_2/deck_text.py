@@ -25,7 +25,7 @@ USE_FOR = {
     "MNZL": ["The broadest US halal portfolio with an added ethical screen", "Lowest MER (0.40%) for a buy-and-hold investor using limit orders"],
     "WSHR": ["Calm core equity holding in CAD, inside any Canadian account", "Avoiding currency conversion and US withholding altogether"],
     "SPWO": ["Adding non-US and emerging-market stocks to a US core", "A satellite position, not a low-risk international holding"],
-    "UMMA": ["International large companies with an ESG screen", "Diversifying a US-heavy halal portfolio"],
+    "UMMA": ["International large companies", "Diversifying a US-heavy halal portfolio"],
     "SPTE": ["A small high-growth satellite (5-10%) for a young, long-horizon investor", "Expressing a view on technology inside halal rules"],
     "SPRE": ["Halal real estate and income, held in an RRSP", "Diversifying away from technology (0.44 correlation with SPUS)"],
     "SPSK": ["The steadier, income-paying part of a halal portfolio (5+ years)", "Replacing bonds, ideally in an RRSP with cheap conversion"],

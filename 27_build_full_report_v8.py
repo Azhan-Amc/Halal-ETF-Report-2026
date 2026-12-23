@@ -593,7 +593,7 @@ def fund_page4(t):
                  + ("no debt-type holding" if t != "SPSK" else f"no Treasury, bill or money-market holding; {100*suk['entries_sukuk_identified']/suk['holding_entries']:.0f}\\% of its holding entries name a sukuk, and the filings alone cannot confirm the rest")
                  + f". Cash outside the holdings: median {r['medcash']:.2f}\\%, highest {r['maxcash']:.2f}\\% of assets (Section~\\ref{{sec:nport}}).")
     elif t == "WSHR":
-        L.append("As a Canadian fund, WSHR files no N-PORT, so its holdings cannot be checked filing by filing; its quarterly Shariah audit fatwa is the available evidence.")
+        L.append("As a Canadian fund, WSHR files no N-PORT, so its holdings cannot be checked filing by filing; its semi-annual Shariah audit fatwa is the available evidence.")
     else:
         L.append("A grantor trust holding only gold files no N-PORT. Its annual reports and bar lists are the evidence: the trust holds allocated bars and, according to its sponsor, does not lend its gold.")
 
@@ -605,7 +605,7 @@ def fund_page4(t):
     else:
         freq = {12: "monthly", 4: "quarterly", 1: "annual"}.get(int(r["per_year"]), f"{int(r['per_year'])} a year")
         cv = "" if pd.isna(r["cv"]) else f" The yearly total varied by {r['cv']:.0f}\\% (coefficient of variation) over its {int(r['full_years'])} full years" + (", among the most stable in the study." if r["cv"] <= 10 else ", which makes it a less predictable source of income." if r["cv"] >= 25 else ".")
-        L.append(f"{int(r['total'])} distributions since {pd.Timestamp(r['first']).strftime('%B %Y')}, usually {freq}; US\\${r['paid_12m']:.3f} per share in the last 12 months"
+        L.append(f"{int(r['total'])} distributions since {pd.Timestamp(r['first']).strftime('%B %Y')}, usually {freq}; {'CA' if t == 'WSHR' else 'US'}\\${r['paid_12m']:.3f} per share in the last 12 months"
                  f" ({f2(buckets.loc[t, 'yield_12m_%'])} yield).{cv}")
         if t == "SPSK":
             L.append(" In 2024 and 2025 a single December payment made up 44--47\\% of the year's total, so its monthly payments alone understate its income.")

@@ -3,7 +3,10 @@ data/
 sec/
 # Build folder and rebuilt PDF
 build/
-paper/halal_etf_report_v8_rebuilt.pdf
+paper/halal_etf_report_v8_2_rebuilt.pdf
+30_check_report_numbers_results.xlsx
+30_check_report_numbers_output.txt
+/halal_etf_report_v8.tex
 paper/profiles/
 paper/fig1_goal_portfolios.png
 paper/fig2_all_in_cost.png

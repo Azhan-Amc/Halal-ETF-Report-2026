@@ -88,7 +88,7 @@
 % ---- Publication identity (one place to change) ----
 \newcommand{\pubseries}{IIR Research Report}
 \newcommand{\pubno}{2026-07}
-\newcommand{\pubversion}{Version 8 (draft), 18 December 2026}
+\newcommand{\pubversion}{Version 8.2 (draft), 21 December 2026}
 \newcommand{\pubdata}{Market data to 10 December 2026}
 \newcommand{\pubrepo}{\url{https://github.com/Azhan-Amc/Halal-ETF-Report-2026}}
 \newcommand{\pubdoi}{\href{https://doi.org/10.5281/zenodo.25401125}{\nolinkurl{doi:10.5281/zenodo.25401125}}}
@@ -112,9 +112,9 @@
 \vspace*{3.2cm}
 {\fontsize{34}{40}\selectfont\sffamily\bfseries The Halal ETF Report 2026\par}
 \vspace{0.5cm}
-{\fontsize{16}{22}\selectfont Every halal ETF a Canadian can buy: how it works,\\ what it really costs, and which goal it fits\par}
+{\fontsize{16}{22}\selectfont The halal ETFs a Canadian can buy: how they work,\\ what they really cost, and which goal they fit\par}
 \vspace{0.7cm}
-{\large\color{iirmuted}A quantitative and structural analysis of the 15 halal exchange-traded funds and gold trusts available to Canadian investors\par}
+{\large\color{iirmuted}A quantitative and structural analysis of 15 halal exchange-traded funds and gold trusts available to Canadian investors\par}
 \vspace{2.2cm}
 {\large Mohammad Azhan Chowdhry\par}
 \vspace{2pt}
@@ -123,7 +123,7 @@
 {\small\color{iirmuted}Annual reference report \,$\cdot$\, Canada \,$\cdot$\, December 2026\\
 15 funds, four pages each \,$\cdot$\, 11 original studies \,$\cdot$\, 148 SEC filings examined \,$\cdot$\, 23 Python scripts, published\\
 \pubversion \,$\cdot$\, \pubdata\\
-islamicinvestmentresearch.com \,$\cdot$\, Archived release: \pubdoi\\
+islamicinvestmentresearch.com \,$\cdot$\, Version 8 archived: \pubdoi\\
 Code and data: \pubrepo\par}
 \vspace{10pt}{\color{iirrule}\rule{\linewidth}{0.35pt}}\par\vspace{4pt}
 {\footnotesize\color{iirmuted} Research and education only. Not financial, tax, legal or religious advice; the author is not a registered adviser or dealer. Fund facts change: check each fund's own documents before investing, and ask a qualified scholar about any question of Shariah compliance. The author holds HLAL and is on Manzil's waiting list for a chequing account; see the disclosures in Appendix~\ref{sec:disclose}.\par}
@@ -132,7 +132,7 @@ Code and data: \pubrepo\par}
 % ---------------- Executive summary (2 pages) ----------------
 \section*{Executive summary}
 \addcontentsline{toc}{section}{Executive summary}\markright{Executive summary}
-{\large This report studies all 15 halal exchange-traded funds and physical gold trusts that a Canadian retail investor can buy, from the point of view of a Canadian holder: in Canadian dollars, after every cost, and with each fund's Shariah supervision documented from its own filings.\par}
+{\large This report studies 15 halal exchange-traded funds and physical gold trusts that a Canadian retail investor can buy, from the point of view of a Canadian holder: in Canadian dollars, after every cost, and with each fund's Shariah supervision documented from its own filings.\par}
 \vspace{4pt}
 \begin{keybox}{Five principal findings}
 \begin{enumerate}[leftmargin=*,itemsep=4pt,label=\textbf{\arabic*}]
@@ -151,8 +151,8 @@ Code and data: \pubrepo\par}
 \midrule
 Preserve (0--3 years) & Cash at 0\%; no ETF qualifies & SPSK is the closest fund but broke this report's 10\% loss limit (May 2020 -- June 2022) \\
 Income & None qualifies yet & SPRE is too volatile; AMEI has paid no distribution yet \\
-Core growth & WSHR (70); MNZL second (65) & Calm, very diversified, priced in CAD. Without the concentration rule: SPUS (85) \\
-Aggressive growth & SPUS (85) & Largest, most liquid, best-supervised; heavy in technology \\
+Core growth & WSHR (70); MNZL second (60) & Calm, very diversified, priced in CAD. Without the concentration rule: SPUS (80) \\
+Aggressive growth & SPUS (80) & Largest, most liquid, well supervised; heavy in technology \\
 Diversifier & GLDM (24; 70 before the Shariah gate) & Same gold as IAU and SGOL at the lowest fee; screened, not certified \\
 \end{tabularx}
 {\footnotesize\color{iirmuted} General research findings, not recommendations for any one person. Goals and scores follow rules written before the data (Appendix~\ref{sec:method}); full ranking in Section~\ref{sec:best}. Quality scores measure documented Shariah governance and investment quality; they are not religious rulings. The gold trusts' cap means they have no Shariah board or audit of their own, not that gold is impermissible.\par}
@@ -227,12 +227,12 @@ Is halal screening a factor tilt? & US funds lean to growth, not to quality & \r
 % ---------------- Abstract and key findings ----------------
 \section*{Abstract}
 \addcontentsline{toc}{section}{Abstract}\markright{Abstract}
-{\small This report studies every halal exchange-traded fund a Canadian retail investor can buy: twelve Shariah-screened equity, real-estate and sukuk ETFs and three physical gold trusts. For each fund it documents the index method, the Shariah supervision and purification, the holdings, the risk, the true yearly cost for a Canadian once currency conversion, withholding tax, purification and spreads are counted, and a quality score built on rules fixed before any return was computed. It ranks the funds six ways and assigns each to one of five investor goals, from preserving capital to aggressive growth. Eleven original studies follow. No halal fund's gap with its conventional market is statistically significant, although a few years of data cannot rule out differences of one or two points a year; about three-quarters of the largest fund's average lead over the S\&P~500 comes from its tilt toward technology and away from financials, and in factor terms the US halal funds are growth funds, not quality funds. The US halal funds overlap heavily (SPUS and HLAL are 84\% the same portfolio) and have become steadily more concentrated since 2020. Gold and sukuk diversify, but their correlation with halal stocks rises in crashes, and no halal holding protected in all four market falls since 2019. In 148 quarterly SEC portfolio reports of the eleven US-listed funds, none showed a security on loan or any borrowing, and no equity fund held a debt-type security; there is no sign that the screens force sales after market falls, although single index reviews can remove a tenth of a fund at once. For a Canadian, a weaker Canadian dollar added 0.7 to 2.4 points a year and cushioned the large crashes, while for the sukuk fund the currency is most of the risk. Costs outside the MER multiply the stated fee by 1.4 to 4.6 times for a Canadian in a TFSA. Data run to 10 December 2026.\par}
+{\small This report studies fifteen funds a Canadian retail investor can buy: twelve Shariah-screened equity, real-estate and sukuk ETFs and three physical gold trusts. For each fund it documents the index method, the Shariah supervision and purification, the holdings, the risk, the true yearly cost for a Canadian once currency conversion, withholding tax, purification and spreads are counted, and a quality score built on rules fixed before any return was computed. It ranks the funds six ways and assigns each to one of five investor goals, from preserving capital to aggressive growth. Eleven original studies follow. No halal fund's gap with its conventional market is statistically significant, although a few years of data cannot rule out differences of one or two points a year; about three-quarters of the largest fund's average lead over the S\&P~500 comes from its tilt toward technology and away from financials, and in factor terms the US halal funds are growth funds, not quality funds. The US halal funds overlap heavily (SPUS and HLAL are 84\% the same portfolio) and have become steadily more concentrated since 2020. Gold and sukuk diversify, but their correlation with halal stocks rises in crashes, and no halal holding protected in all four market falls since 2019. In 148 quarterly SEC portfolio reports of the eleven US-listed funds, none showed a security on loan or any borrowing, and no equity fund held a debt-type security; there is no sign that the screens force sales after market falls, although single index reviews can remove a tenth of a fund at once. For a Canadian, a weaker Canadian dollar added 0.7 to 2.4 points a year and cushioned the large crashes, while for the sukuk fund the currency is most of the risk. Costs outside the MER multiply the stated fee by 1.4 to 4.6 times for a Canadian in a TFSA. Data run to 10 December 2026.\par}
 
 \begin{keybox}{The study at a glance}
 \small
 \begin{tabularx}{\linewidth}{@{}>{\bfseries}p{3.3cm}X@{}}
-Universe & All 15 funds a Canadian retail investor can buy: 12 halal ETFs and 3 physical gold trusts (1 listed in Canada, 14 in the US). \\
+Universe & 15 funds a Canadian retail investor can buy: 12 halal ETFs and 3 physical gold trusts (1 listed in Canada, 14 in the US). One more halal ETF, KWIN, is not yet covered (Appendix~A). \\
 Data & Daily total-return prices and distributions (Yahoo Finance) to 10 Dec.\ 2026; USD/CAD (Yahoo Finance CAD=X); 148 quarterly SEC Form N-PORT filings, May 2020--Aug.\ 2026; Fama--French factors to 30 Oct.\ 2026; prospectuses, annual reports and Shariah certificates. \\
 Methods & Newey-West (HAC) regressions; sector and Fama--French five-factor-plus-momentum attribution; crash-window, rolling-correlation and currency decompositions; portfolio simulations in Canadian dollars after each fund's ongoing costs (rebalancing trades not charged). \\
 Governance & Goal rules and scorecard written before the data; every later change logged in Appendix~A. \\
@@ -245,7 +245,7 @@ Reproducibility & 23 Python scripts numbered 01--29 by step (pandas, NumPy, matp
 
 \begin{keybox}{Twelve things every Canadian halal investor should know}
 \begin{enumerate}[leftmargin=*,itemsep=3pt]
-\item \textbf{There are 15 halal ETFs and gold trusts a Canadian can buy}, but only one, WSHR, is listed in Canada and priced in Canadian dollars. The other eleven ETFs and the three gold trusts trade in US dollars.
+\item \textbf{Of the 15 halal ETFs and gold trusts studied}, only one, WSHR, is listed in Canada and priced in Canadian dollars. The other eleven ETFs and the three gold trusts trade in US dollars.
 \item \textbf{The MER is not what you pay.} Once currency conversion, withholding tax, purification and trading spreads are counted, a Canadian holding these funds in a TFSA through a standard account pays 1.4 to 4.6 times the MER. Over 20 years, these hidden costs take \$1{,}000 to \$6{,}300 of a \$10{,}000 investment (Section~\ref{sec:cost20}).
 \item \textbf{The data cannot yet say whether halal screening costs or earns returns.} No fund's gap with its conventional market is statistically significant. SPUS led the S\&P~500 by 2.1 points a year over seven years, but the 95\% range runs from $-$1.6 to $+$5.7: a real effect of one or two points a year could hide inside it (Section~\ref{sec:vsmarket}).
 \item \textbf{The halal edge was a sector mix, not stock picking.} Of SPUS's 2.07-point yearly lead, 1.27 points came from holding more technology and 0.32 from holding no banks or insurers: 77\% of the lead. What is left is indistinguishable from zero. In factor terms SPUS and HLAL lean against cheap ``value'' stocks but show no quality tilt; only WSHR, built for it, does. When technology lags, the same mix will cost returns (Sections~\ref{sec:tilt} and~\ref{sec:factors}).

@@ -15,11 +15,11 @@ FUNDS["WSHR"] = dict(
     rebalance="Quarterly",
     distribution="Quarterly",
     shariah="Fund and index certified by Ratings Intelligence Partners; semi-annual Shariah audit certificate",
-    purification="Published (quarterly figures; CAD 0.00357 per unit for Jul--Dec 2025)",
+    purification="Published every quarter; audit certificate: CAD 0.00357 per unit for Jul--Dec 2025",
     what=(
         "WSHR is the only halal ETF that trades in Canadian dollars on a Canadian exchange, which makes it the "
         "simplest halal fund for a Canadian to hold: no currency conversion and no US withholding tax on the investor's side. "
-        "Despite the ``world'' in its name, it holds only \\emph{developed}-market stocks with the best mix of quality and low volatility. About half is in the US (48\\% in 2026), 12\\% in Japan and about 7\\% each in the UK and Switzerland."
+        "Despite the ``world'' in its name, it holds only \\emph{developed}-market stocks with the best mix of quality and low volatility. The US is the largest country (41\\% in Mackenzie's March 2026 report, 48\\% on Wealthsimple's page), then Japan, Switzerland and the UK."
     ),
     how=(
         "The index starts from the Dow Jones Islamic Market developed-markets universe, already screened for Shariah "
@@ -46,14 +46,14 @@ FUNDS["WSHR"] = dict(
 FUNDS["MNZL"] = dict(
     name="Manzil Russell Halal USA Broad Market ETF",
     tag="A broad US halal fund that starts from the Russell 1000, adds an ethical screen, and holds almost 500 companies.",
-    issuer="Manzil (sponsor); Empirical Finance LLC (issuer)",
+    issuer="Manzil Investment Advisors (sub-adviser); EA Advisers (adviser)",
     listing="Nasdaq, USD",
-    launch="19 November 2025",
+    launch="18 November 2025",
     strategy="Index: Russell IdealRatings Manzil Halal USA Broad Market Custom Index",
-    rebalance="Per FTSE Russell ground rules (Nov.\\ 2025)",
-    distribution="Annual (one distribution so far, Dec.\\ 2025)",
+    rebalance="Quarterly",
+    distribution="Annual (one so far, Dec.\\ 2025)",
     shariah="Independent three-member Shariah board; IFAAS as external Shariah auditor",
-    purification="Process stated; rate not found in public documents",
+    purification="Quarterly estimate promised; none found online (Dec.\\ 2026)",
     what=(
         "MNZL is the newest broad US halal fund and the only one sponsored by a Canadian Islamic finance company. Its goal is "
         "the same as SPUS and HLAL, but it starts from the Russell 1000 rather than the S\\&P 500, so it holds about 490 "
@@ -64,14 +64,15 @@ FUNDS["MNZL"] = dict(
     how=(
         "FTSE Russell builds the index from the Russell IdealRatings 1000 Islamic Index: Russell 1000 companies screened by "
         "IdealRatings with ratings based on AAOIFI standards. Manzil's custom version then excludes further companies on "
-        "ethical grounds and weights the rest by market value. Turnover is low (about 11\\% a year); being young and small, "
-        "the fund trades only a few thousand shares a day."
+        "ethical grounds and weights the rest by market value. Being young and small, the fund trades only "
+        "a few thousand shares a day."
     ),
     shariah_text=(
         "MNZL has the strongest governance set-up among the young funds: a named, independent three-member Shariah board "
-        "and a separate external Shariah auditor (IFAAS). Its screen follows AAOIFI's 30\\% limits. The one gap is "
-        "purification: a process is described, but no rate was found in public documents, so this report assumes 5\\% of "
-        "dividends. With a yield near zero, the assumption has almost no effect on cost."
+        "and an external Shariah auditor (IFAAS). Its screen caps debt and cash at 33\\% of average market value, looser than "
+        "AAOIFI's 30\\% (score 1). Purification is the gap: the prospectus promises a quarterly per-share estimate on the "
+        "fund's website, but none was found there in December 2026, so this report assumes 5\\% of dividends, which barely "
+        "affects cost."
     ),
     holdings=[("Apple", 17.13), ("Broadcom", 5.66), ("Tesla", 3.89), ("Eli Lilly", 3.81), ("AMD", 3.17),
               ("Micron", 3.00), ("Johnson \\& Johnson", 2.28), ("AbbVie", 1.74), ("Procter \\& Gamble", 1.30),
@@ -85,14 +86,14 @@ FUNDS["MNZL"] = dict(
 FUNDS["SPUS"] = dict(
     name="SP Funds S\\&P 500 Sharia Industry Exclusions ETF",
     tag="The largest halal ETF in the world: the Shariah-compliant part of the S\\&P 500.",
-    issuer="SP Funds (Tidal Financial Group)",
+    issuer="SP Funds; Tidal Investments (adviser), ShariaPortfolio (sub-adviser)",
     listing="NYSE Arca, USD",
     launch="17 December 2019",
     strategy="Index: S\\&P 500 Shariah Industry Exclusions Index",
-    rebalance="Per S\\&P index rules",
+    rebalance="Monthly",
     distribution="Monthly",
-    shariah="SP Funds Shariah Supervisory Board; Raqaba as Shariah adviser and auditor",
-    purification="Published every quarter (1.81\\% of dividends, Q1 2026)",
+    shariah="Index Shariah board (Ratings Intelligence, for S\\&P); Raqaba as Sharia adviser and annual auditor",
+    purification="Published by SP Funds (calculator; 1.81\\% of dividends, Q1 2026)",
     what=(
         "SPUS holds the companies of the S\\&P 500 that pass a Shariah screen, about 220 of the 500. It is the largest halal "
         "ETF by a wide margin (about US\\$3.4 billion), the most traded, and the cheapest to trade: its median bid-ask spread is "
@@ -106,14 +107,15 @@ FUNDS["SPUS"] = dict(
         "in 2026). The remaining companies are weighted by market capitalization. The fund pays a distribution every month."
     ),
     shariah_text=(
-        "SPUS scores full marks on every Shariah line: a Shariah board for the fund family, a separate Shariah adviser and "
-        "auditor (Raqaba), a screen at the AAOIFI 30\\% level, and a purification factor published every quarter, with a free "
-        "online calculator. For example, an investor who received \\$100 of SPUS dividends in Q1 2026 would give \\$1.81."
+        "SPUS scores well on Shariah quality but not full marks. Its prospectus names a separate Sharia adviser and annual "
+        "auditor (Raqaba) and a screen that S\\&P tightened to the AAOIFI 30\\% level in August 2026, and SP Funds publishes "
+        "purification factors with a free online calculator. The Shariah board it describes, though, belongs to the index "
+        "(Ratings Intelligence's scholars, for S\\&P); no board for the fund itself is named, so it scores 1 on that line. For example, an investor who received \\$100 of SPUS dividends in Q1 2026 would give \\$1.81."
     ),
     holdings=[("Apple", 13.68), ("NVIDIA", 10.63), ("Microsoft", 10.26), ("Alphabet", 4.62), ("Broadcom", 4.59),
               ("Eli Lilly", 3.02), ("Tesla", 2.96), ("AMD", 2.53), ("Micron", 2.39), ("ExxonMobil", 1.85)],
     holdings_date="12 Nov.\\ 2026",
-    best_for="Investors who want the most liquid, best-supervised halal fund of large US companies, and accept a heavy technology weight.",
+    best_for="Investors who want the most liquid, well-supervised halal fund of large US companies, and accept a heavy technology weight.",
     not_for="Anyone who wants a diversified core: under this report's concentration rule (top ten above 50\\%), SPUS counts as an aggressive fund.",
     watch="Concentration in a handful of technology stocks; it fell 25.8\\% in CAD in 2022. In a TFSA, 15\\% of its (small) dividends is withheld by the US.",
 )
@@ -158,14 +160,14 @@ FUNDS["HLAL"] = dict(
 FUNDS["SPWO"] = dict(
     name="SP Funds S\\&P World ETF",
     tag="Halal stocks outside the US, split between developed and emerging markets.",
-    issuer="SP Funds (Tidal Financial Group)",
+    issuer="SP Funds; ShariaPortfolio (adviser), Tidal Investments (sub-adviser)",
     listing="NYSE Arca, USD",
-    launch="20 December 2023",
+    launch="19 December 2023",
     strategy="Index: S\\&P Developed ex-US \\& Emerging Markets 50/50 Shariah Index",
-    rebalance="Per S\\&P index rules",
+    rebalance="Monthly",
     distribution="Monthly",
-    shariah="SP Funds Shariah Supervisory Board; Raqaba",
-    purification="Published every quarter (1.55\\% of dividends, Q1 2026)",
+    shariah="Index Shariah board (Ratings Intelligence, for S\\&P); Raqaba as Sharia adviser and annual auditor",
+    purification="Published by SP Funds (calculator; 1.55\\% of dividends, Q1 2026)",
     what=(
         "SPWO is the international complement to SPUS: it holds Shariah-compliant companies outside the US, half in "
         "developed markets and half in emerging markets. About 390 companies are held, but one dominates: Taiwan "
@@ -180,8 +182,9 @@ FUNDS["SPWO"] = dict(
         "than a world index would."
     ),
     shariah_text=(
-        "SPWO has the same Shariah set-up as the other SP Funds: a Shariah board, Raqaba as adviser and auditor, and a "
-        "purification factor published every quarter. It scores full marks on Shariah quality."
+        "SPWO has the same Shariah set-up as the other SP Funds: the index's Shariah board (Ratings Intelligence, for S\\&P), "
+        "Raqaba as Sharia adviser and annual auditor, and published purification factors. With no board named for the fund "
+        "itself, it scores 1 on the board line and full marks on the other three."
     ),
     holdings=[("Taiwan Semiconductor", 20.46), ("Samsung Electronics", 3.53), ("ASML", 2.91), ("Alibaba", 2.91),
               ("SK hynix", 2.58), ("MediaTek", 2.24), ("Roche", 1.59), ("Novartis", 1.37), ("Nestl\\'e", 1.28),
@@ -194,38 +197,37 @@ FUNDS["SPWO"] = dict(
 
 FUNDS["UMMA"] = dict(
     name="Wahed Dow Jones Islamic World ETF",
-    tag="The 100 largest halal companies outside the US, with an added ESG screen; actively managed.",
+    tag="About 100 of the largest halal companies outside the US; actively managed.",
     issuer="Wahed Invest",
     listing="Nasdaq, USD",
     launch="7 January 2022",
     strategy="Active; loosely follows the Dow Jones Islamic Market International Titans 100 Index",
     rebalance="Active management",
     distribution="Quarterly",
-    shariah="Shariyah Review Bureau (Shariah board and audit); index screens for S\\&P by Ratings Intelligence",
-    purification="Published every quarter by Wahed (rate not retrieved; 5\\% assumed)",
+    shariah="Shariah board from Shariyah Review Bureau, which also audits; index screens by Ratings Intelligence",
+    purification="Published by Wahed (5\\% of dividends)",
     what=(
         "UMMA gives exposure to large Shariah-compliant companies outside the US, in both developed and emerging markets. "
         "It is actively managed but stays close to the Dow Jones Islamic Market International Titans 100 Index, the 100 "
-        "largest compliant non-US companies, and Wahed adds an environmental, social and governance (ESG) screen using "
-        "RepRisk data. Its largest positions are Asian semiconductor makers: Samsung, SK hynix and TSMC together are about "
+        "largest compliant non-US companies, with low turnover. Its largest positions are Asian semiconductor makers: Samsung, SK hynix and TSMC together are about "
         "20\\% of the fund."
     ),
     how=(
         "The starting point is the Titans 100 index from S\\&P Dow Jones Indices, which screens companies for business "
-        "activity and financial ratios (30\\% debt, 30\\% cash and interest-bearing securities, 5\\% prohibited income on "
-        "the fund's certificate). Wahed's managers then remove companies with ESG controversies and set the weights. "
-        "Because it is active, UMMA has no single index to be measured against."
+        "activity and financial ratios. The September 2026 prospectus gives the limits as 33\\% each for debt, cash and "
+        "interest-bearing securities, and receivables, against 24-month average market value, and 5\\% for prohibited "
+        "income. Because it is active, UMMA is not bound to hold the index exactly."
     ),
     shariah_text=(
-        "The Shariyah Review Bureau acts as the fund's Shariah board and also reviews it, so the audit line scores 1 of 2. "
-        "The 30\\% limits score full marks. Wahed publishes purification data every quarter, but the figure for UMMA was not "
-        "retrieved, so this report assumes 5\\% of dividends."
+        "Scholars from the Shariyah Review Bureau sit as the fund's own Shariah board, and the Bureau also carries out the "
+        "audit, so the audit line scores 1 of 2. The 33\\% limits score 1 against AAOIFI's 30\\%. Wahed publishes "
+        "purification amounts for every distribution, at 5\\% of the dividend, and this report uses them."
     ),
     holdings=[("Samsung Electronics", 8.24), ("SK hynix", 6.61), ("Taiwan Semiconductor", 5.40), ("ASML", 4.25),
               ("Constellation Software", 3.47), ("Roche", 3.19), ("Infineon", 2.96), ("Unilever", 2.63),
               ("Murata Manufacturing", 2.60), ("AstraZeneca", 2.59)],
     holdings_date="16 Sep.\\ 2026",
-    best_for="Investors who want international halal stocks with an ESG screen and a focus on the largest companies.",
+    best_for="Investors who want international halal stocks with a focus on the largest companies.",
     not_for="Cost-sensitive investors: its 0.65\\% MER is the highest of the passive-style international funds.",
     watch="It fell 28.2\\% in its first year (2022) and took about two years to recover.",
 )
@@ -233,14 +235,14 @@ FUNDS["UMMA"] = dict(
 FUNDS["SPTE"] = dict(
     name="SP Funds S\\&P Global Technology ETF",
     tag="Halal technology companies from around the world: a concentrated, high-risk sector fund.",
-    issuer="SP Funds (Tidal Financial Group)",
+    issuer="SP Funds; ShariaPortfolio (adviser), Tidal Investments (sub-adviser)",
     listing="NYSE Arca, USD",
-    launch="1 December 2023",
+    launch="30 November 2023",
     strategy="Index: S\\&P Global 1200 Shariah Information Technology Capped Index",
-    rebalance="Per S\\&P index rules (capped weights)",
+    rebalance="Monthly (capped weights)",
     distribution="Monthly",
-    shariah="SP Funds Shariah Supervisory Board; Raqaba",
-    purification="Published every quarter (2.27\\% of dividends, Q1 2026)",
+    shariah="Index Shariah board (Ratings Intelligence, for S\\&P); Raqaba as Sharia adviser and annual auditor",
+    purification="Published by SP Funds (calculator; 2.27\\% of dividends, Q1 2026)",
     what=(
         "SPTE holds Shariah-compliant information-technology companies from the S\\&P Global 1200, about 110 of them. It "
         "is the most volatile fund in this report (29.5\\% a year over three years) and the most concentrated equity fund "
@@ -253,8 +255,8 @@ FUNDS["SPTE"] = dict(
         "its fee; the causes are not published."
     ),
     shariah_text=(
-        "Same full-marks set-up as the other SP Funds: Shariah board, Raqaba as adviser and auditor, AAOIFI-level screen, "
-        "and quarterly purification factors."
+        "Same set-up as the other SP Funds: the index's Shariah board, Raqaba as Sharia adviser and annual auditor, an "
+        "AAOIFI-level screen and published purification factors; 1 on the board line, full marks on the other three."
     ),
     holdings=[("Apple", 12.81), ("Taiwan Semiconductor", 10.86), ("Microsoft", 10.04), ("NVIDIA", 8.91),
               ("ASML", 4.80), ("MediaTek", 4.79), ("Broadcom", 4.41), ("SAP", 2.51), ("Micron", 2.22),
@@ -288,7 +290,7 @@ FUNDS["AMGR"] = dict(
         "AMGR is one of three ETFs that Saturna Capital, manager of the Amana mutual funds since 1986, listed on Nasdaq in "
         "June 2026. It brings the Amana Growth strategy, long-term growth from about 30 large companies, into an ETF. Its "
         "holdings look like a concentrated version of SPUS with more foreign names: Apple, NVIDIA, TSMC, Alphabet, Microsoft "
-        "and ASML each weigh 6--8\\%. A fourth fund, an Amana sukuk ETF, was announced in May 2026 but was not among the "
+        "and ASML each weigh 6--8\\%. A fourth fund, an Amana sukuk ETF, was filed in March 2026 but was not among the "
         "three that began trading."
     ),
     how=(
@@ -308,7 +310,7 @@ FUNDS["AMGR"] = dict(
 
 FUNDS["AMEI"] = dict(
     name="Amana Equity Income ETF",
-    tag="Actively managed halal dividend stocks: the only ETF in the list designed for income.",
+    tag="Actively managed halal dividend stocks: the only one of the 15 funds designed for income.",
     issuer="Saturna Capital (Amana Funds)",
     listing="Nasdaq, USD",
     launch="24 June 2026",
@@ -320,7 +322,7 @@ FUNDS["AMEI"] = dict(
     what=(
         "AMEI aims for income and growth from about 30 dividend-paying companies. Its holdings mix technology and health "
         "care leaders (TSMC, Eli Lilly, Microsoft) with industrial companies such as Rockwell Automation, W.W.~Grainger and "
-        "Illinois Tool Works. It also holds about 6\\% in US dollars; Amana's funds keep cash in murabaha and wakala "
+        "Illinois Tool Works. It also holds about 6\\% in US dollars; its prospectus lets it place cash in murabaha and wakala "
         "arrangements rather than in interest-bearing deposits. It is the only fund in this report built for income, but it "
         "had not yet paid a distribution, so it cannot yet pass the income test."
     ),
@@ -371,14 +373,14 @@ FUNDS["AMEM"] = dict(
 FUNDS["SPRE"] = dict(
     name="SP Funds S\\&P Global REIT Sharia ETF",
     tag="Halal real estate investment trusts worldwide: high income, but equity-like risk.",
-    issuer="SP Funds (Tidal Financial Group)",
+    issuer="SP Funds; Tidal Investments (adviser), ShariaPortfolio (sub-adviser)",
     listing="NYSE Arca, USD",
-    launch="30 December 2020",
+    launch="29 December 2020",
     strategy="Index: S\\&P Global All Equity REIT Shariah Capped Index",
-    rebalance="Per S\\&P index rules (capped weights)",
+    rebalance="Monthly (capped weights)",
     distribution="Monthly",
-    shariah="SP Funds Shariah Supervisory Board; Raqaba",
-    purification="Published every quarter (0.52\\% of dividends, Q1 2026)",
+    shariah="Index Shariah board (Ratings Intelligence, for S\\&P); Raqaba as Sharia adviser and annual auditor",
+    purification="Published by SP Funds (calculator; 0.52\\% of dividends, Q1 2026)",
     what=(
         "SPRE holds real estate investment trusts that pass a Shariah screen. Most REITs fail because they borrow heavily, so "
         "only about 22 qualify, and the four largest (Welltower, Goodman Group, Equinix and Sun Communities) are about half "
@@ -391,7 +393,7 @@ FUNDS["SPRE"] = dict(
         "from prohibited tenants) and for debt, then caps the weight of the largest holdings."
     ),
     shariah_text=(
-        "Full marks on Shariah quality, like the other SP Funds. Its purification rate is low (0.52\\% of dividends) because "
+        "The same Shariah set-up as the other SP Funds (1 on the board line, full marks on the other three). Its purification rate is low (0.52\\% of dividends) because "
         "rental income from compliant REITs contains little prohibited income."
     ),
     holdings=[("Welltower", 13.91), ("Goodman Group", 13.13), ("Equinix", 12.23), ("Sun Communities", 10.89),
@@ -406,13 +408,13 @@ FUNDS["SPRE"] = dict(
 FUNDS["SPSK"] = dict(
     name="SP Funds Dow Jones Global Sukuk ETF",
     tag="The only sukuk ETF available to Canadians: the halal alternative to a bond fund.",
-    issuer="SP Funds (Tidal Financial Group)",
+    issuer="SP Funds; Tidal Investments (adviser), ShariaPortfolio (sub-adviser)",
     listing="NYSE Arca, USD",
-    launch="30 December 2019",
+    launch="27 December 2019",
     strategy="Index: Dow Jones Sukuk Total Return (ex-Reinvestment) Index",
-    rebalance="Per S\\&P index rules",
+    rebalance="Monthly",
     distribution="Monthly",
-    shariah="SP Funds Shariah Supervisory Board; Raqaba",
+    shariah="Index Shariah board (Ratings Intelligence, for S\\&P); Raqaba as Sharia adviser and annual auditor",
     purification="Not required (profit from asset-based sukuk)",
     what=(
         "Sukuk are Islamic investment certificates: instead of lending money for interest, the holder owns a share of an "
@@ -428,7 +430,7 @@ FUNDS["SPSK"] = dict(
         "Canadian dollar also rose over those years; it was recovered only in November 2024."
     ),
     shariah_text=(
-        "Sukuk income is rent and profit from assets rather than interest, and SP Funds does not apply a purification factor to it; this relies on the Shariah board's screening of each sukuk structure, since some structures can carry small receivables or incidental impure income. Shariah quality scores full marks. "
+        "Sukuk income is rent and profit from assets rather than interest, and SP Funds does not apply a purification factor to it; this relies on the index provider's Shariah screening of each sukuk structure, since some structures can carry small receivables or incidental impure income. As for the other SP Funds, no board is named for the fund itself, so it scores 1 on the board line and full marks on the other three. "
         "One tax point is uncertain: a US fund's distributions to a Canadian are normally taxed at 15\\% in a TFSA, and the US "
         "exemption for interest-type income may not apply to foreign sukuk; this report assumes the 15\\% applies."
     ),

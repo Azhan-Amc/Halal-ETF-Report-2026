@@ -4,7 +4,7 @@ MNZL,G3 Core growth,10,0.03,0.4,0.002,0.004,0.0,0.3,assumed (AUM < US$50M),0.607
 SPUS,G3 Core growth,10,0.59,0.45,0.011,0.088,0.001,0.02,"published (SP Funds, Aug 2026)",0.471,0.02,0.002,0.3,0.02,0.852,0.572,0.484,1.89,published,2,3
 HLAL,G3 Core growth,10,0.42,0.5,0.021,0.063,0.001,0.1,assumed (AUM >= US$50M),0.435,,0.01,0.3,0.02,0.895,0.615,0.552,1.79,published,3,4
 SPWO,G4 Aggressive,10,1.2,0.55,0.019,0.18,0.12,0.14,"published (SP Funds, Aug 2026)",0.846,0.14,0.014,0.3,0.02,1.183,0.903,0.723,2.15,published,1,2
-UMMA,G4 Aggressive,10,0.86,0.65,0.043,0.129,0.086,0.1,assumed (AUM >= US$50M),0.546,,0.01,0.3,0.02,1.218,0.938,0.809,1.87,assumed: 5% of dividends (no rate published),3,3
+UMMA,G4 Aggressive,10,0.86,0.65,0.043,0.129,0.086,0.1,assumed (AUM >= US$50M),0.546,,0.01,0.3,0.02,1.218,0.938,0.809,1.87,published,3,3
 SPTE,G4 Aggressive,10,0.87,0.55,0.02,0.13,0.039,0.38,"published (SP Funds, Aug 2026)",0.765,0.38,0.038,0.3,0.02,1.077,0.797,0.667,1.96,published,1,1
 AMGR,G3 Core growth,10,0.0,0.61,0.0,0.0,0.0,0.3,assumed (AUM < US$50M),0.544,,0.03,0.3,0.02,0.94,0.66,0.66,1.54,no distribution yet,6,5
 AMEM,G3 Core growth,10,0.0,0.91,0.0,0.0,0.0,0.3,assumed (AUM < US$50M),3.703,,0.03,0.3,0.02,1.24,0.96,0.96,1.36,no distribution yet,8,7

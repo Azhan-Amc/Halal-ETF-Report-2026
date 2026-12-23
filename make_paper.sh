@@ -15,7 +15,7 @@ python3 07_fund_profile_charts.py        # one chart per fund -> paper/profiles/
 python3 28_build_data_release.py "$STUDY"   # CSV, Excel workbook, dictionary, checksums -> data_release/
 
 rm -rf "$BUILD"; mkdir -p "$BUILD"
-cp report_text_v8/*.tex report_text_v8/*.py "$BUILD/"
+cp report_text_v8_2/*.tex report_text_v8_2/*.py "$BUILD/"
 cp 27_build_full_report_v8.py "$BUILD/"
 cp -r fonts "$BUILD/fonts"
 cp paper/fig1_goal_portfolios.png "$BUILD/"
@@ -28,5 +28,5 @@ python3 27_build_full_report_v8.py "$STUDY"
 latexmk -xelatex -interaction=nonstopmode halal_etf_report_v8.tex > latex.log 2>&1 || {
     echo "LaTeX failed: see build/latex.log"; exit 1; }
 
-cp halal_etf_report_v8.pdf "$STUDY/paper/halal_etf_report_v8_rebuilt.pdf"
-echo "Done: paper/halal_etf_report_v8_rebuilt.pdf and data_release/"
+cp halal_etf_report_v8.pdf "$STUDY/paper/halal_etf_report_v8_2_rebuilt.pdf"
+echo "Done: paper/halal_etf_report_v8_2_rebuilt.pdf and data_release/"
